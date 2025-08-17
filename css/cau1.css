@@ -1,0 +1,38 @@
+html {
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fcf5ed;
+}
+
+h1 {
+    text-align: center;
+    color: #8c4609;
+}
+
+table {
+    margin: 0 auto;
+    border: none;
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1px solid #d2cec5;
+}
+
+td {
+    padding: 10px;
+}
+
+tr td:first-child::before {
+    content: "☕";
+    margin-left: -10px;
+    padding-right: 4px;
+}
+
+tr td:last-child {
+    padding-left: 100px;
+    font-weight: 600;
+    color: #8c4609;
+}
